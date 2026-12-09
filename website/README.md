@@ -40,7 +40,7 @@ Hapni `index.html` me Notepad ose me ndonjë program tjetër për tekst, kërkon
 data-wa="... Mix i shijeve (19 pjesë – 15€)."   ← mesazhi që shkon në WhatsApp
 ```
 
-**Orari.** Kërkoni `ORARI`. Hiqni `<!--` dhe `-->` rreth rreshtit me orar dhe shkruani orarin tuaj.
+**Orari.** Orari del në 2 vende: kërkoni `E Martë – E Shtunë` dhe ndryshojeni në të dy vendet. Për Google ndryshoni edhe `openingHoursSpecification` në krye të `index.html`.
 
 **Numri i WhatsApp-it.** Ndryshohet në `js/main.js`, te `var WHATSAPP = '38345404819';`. Shkruhet me 383 përpara, pa 0 në fillim dhe pa hapësira.
 
