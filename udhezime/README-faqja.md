@@ -1,6 +1,8 @@
 # Faqja e Nektarina Sweets
 
-Kjo dosje është faqja e plotë. Nuk ka nevojë për program apo databazë, sepse janë vetëm skedarë të thjeshtë.
+Dosja `website` është faqja e plotë. Kur e ngarkoni online, ngarkoni **vetëm** përmbajtjen e saj: `index.html`, `css`, `js`, `img`. Ky udhëzim mbetet jashtë faqes.
+
+Faqja  Nuk ka nevojë për program apo databazë, sepse janë vetëm skedarë të thjeshtë.
 
 ## Si ta shikoni në kompjuter
 
@@ -22,7 +24,11 @@ Faqja është publikuar në **Cloudflare** (falas), te adresa:
 
 Llogaria e Cloudflare-it është e lidhur me emailin e Nektarinës.
 
-**Si ndryshohet faqja online:** ndryshoni skedarët këtu, bëni zip përsëri përmbajtjen e dosjes (`index.html`, `css`, `js`, `img`) dhe ngarkojeni përsëri te Cloudflare, te Worker-i `www`. Hapat e plotë janë te udhëzimi PDF për Cloudflare.
+**Si ndryshohet faqja online:**
+1. Ndryshoni skedarët në dosjen `website`.
+2. Bëni zip përmbajtjen e saj: zgjidhni `index.html`, `css`, `js`, `img`, klikoni me të djathtën dhe zgjidhni *Send to → Compressed (zipped) folder*.
+3. Te Cloudflare hapni **Workers & Pages** → Worker-i **www**, dhe me butonin për ngarkimin e versionit të ri (Static Assets) ngarkoni zip-in.
+4. Hapni faqen dhe shtypni **Ctrl + F5**.
 
 **Nëse e ndërroni adresën** (p.sh. kur të blini domain-in `nektarinasweets.com`): hapni `index.html`, kërkoni (Ctrl+F) `https://www.nektarinasweets.workers.dev/` dhe ndërrojeni me adresën e re **në të gjitha vendet**. Janë 5 vende në krye të faqes. Kështu, kur ndahet linku në WhatsApp, Facebook ose Instagram, del fotoja me logon.
 
