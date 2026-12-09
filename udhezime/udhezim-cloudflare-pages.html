@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<title>Udhëzim: Faqja e Nektarinës në Cloudflare Pages</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  @page{size:A4;margin:16mm 15mm 16mm}
+  *{box-sizing:border-box}
+  body{font-family:Inter,sans-serif;color:#2B1A14;font-size:11.5pt;line-height:1.55;margin:0}
+  h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin:0}
+  .cover{background:#EE7F4A;color:#fff;border-radius:22px;padding:30px 32px;margin-bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+  .cover h1{font-size:30pt;line-height:1}
+  .cover p{margin:10px 0 0;font-size:12pt;opacity:.95}
+  .cover img{height:110px}
+  .box{background:#FFF6EF;border-radius:16px;padding:14px 18px;margin:12px 0}
+  .box.warn{background:#FFF1E8;border-left:5px solid #EE7F4A}
+  .box.ok{background:#EEF8F1;border-left:5px solid #22A55B}
+  .step{display:grid;grid-template-columns:44px 1fr;gap:14px;margin:18px 0;break-inside:avoid}
+  .num{width:44px;height:44px;border-radius:50%;background:#2B1A14;color:#fff;font-family:"Bricolage Grotesque";font-weight:800;font-size:18pt;display:grid;place-items:center}
+  .step h2{font-size:15pt;margin:6px 0 6px}
+  ol,ul{margin:6px 0;padding-left:20px}
+  li{margin:3px 0}
+  b.ui{background:#2B1A14;color:#fff;font-weight:600;padding:1px 7px;border-radius:6px;font-size:10pt;white-space:nowrap}
+  code{background:#F3E6DD;padding:1px 6px;border-radius:5px;font-size:10pt}
+  .muted{color:#7A6A63;font-size:10pt}
+  .section{font-family:"Bricolage Grotesque";font-size:18pt;color:#EE7F4A;margin:26px 0 4px;break-after:avoid}
+  .pb{break-before:page}
+  table{border-collapse:collapse;width:100%;font-size:10.5pt;margin-top:6px}
+  td{border-bottom:1px solid #F0DFD4;padding:7px 6px;vertical-align:top}
+  td:first-child{font-weight:600;width:42%}
+  .foot{margin-top:24px;color:#7A6A63;font-size:9.5pt;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div>
+    <h1>Faqja e Nektarinës<br>në internet, falas</h1>
+    <p>Udhëzim hap pas hapi për <b>Cloudflare Pages</b>. Zgjat rreth 15 minuta.</p>
+  </div>
+  <img src="../website/img/logo-full-white.png" alt="">
+</div>
+
+<div class="box">
+  <b>Çka ju duhet para se të filloni:</b>
+  <ul>
+    <li>Skedari <code>nektarina-website.zip</code>, i fundit që ju është dërguar. <b>Mos e hapni</b>, do ta ngarkoni ashtu siç është.</li>
+    <li>Një adresë emaili dhe një kompjuter, sepse nga telefoni është më vështirë.</li>
+    <li>Për domain-in, që është opsional: një kartë bankare.</li>
+  </ul>
+  <span class="muted">Shënim: Cloudflare është në anglisht. Butonat që duhet të klikoni janë shkruar si <b class="ui">kështu</b>. Cloudflare e ndryshon herë pas here pamjen, ndaj nëse një buton quhet pak ndryshe, kërkoni fjalën më të afërt.</span>
+</div>
+
+<div class="section">Pjesa 1: Vendoseni faqen në internet</div>
+
+<div class="step"><div class="num">1</div><div>
+  <h2>Hapni llogari falas</h2>
+  <ol>
+    <li>Shkoni te <b>dash.cloudflare.com/sign-up</b>.</li>
+    <li>Shkruani emailin dhe një fjalëkalim, pastaj klikoni <b class="ui">Sign up</b>.</li>
+    <li>Hapni emailin që ju dërgon Cloudflare dhe klikoni linkun për ta konfirmuar llogarinë.</li>
+  </ol>
+  <span class="muted">Nëse në fillim ju pyet të shtoni një "website" ose "domain", mund ta kaloni. Për faqen nuk duhet.</span>
+</div></div>
+
+<div class="step"><div class="num">2</div><div>
+  <h2>Hapni "Workers &amp; Pages"</h2>
+  <ol>
+    <li>Në menunë majtas klikoni <b class="ui">Workers &amp; Pages</b>. Mund të jetë brenda grupit <b class="ui">Compute</b>.</li>
+    <li>Klikoni <b class="ui">Create application</b> ose <b class="ui">Create</b>.</li>
+  </ol>
+</div></div>
+
+<div class="step"><div class="num">3</div><div>
+  <h2>Zgjidhni "Pages" dhe ngarkimin me dorë</h2>
+  <ol>
+    <li>Zgjidhni skedën <b class="ui">Pages</b>.</li>
+    <li>Zgjidhni <b class="ui">Drag and drop your files</b> (ose <b class="ui">Use direct upload</b>) dhe klikoni <b class="ui">Get started</b>.</li>
+  </ol>
+  <div class="box warn">Nëse shihni vetëm "Workers" dhe jo "Pages", kërkoni në atë faqe një link të vogël si <i>"Looking to deploy Pages? Get started"</i>. <b>Mos zgjidhni "Connect to Git"</b>, sepse ajo është për programues.</div>
+</div></div>
+
+<div class="step"><div class="num">4</div><div>
+  <h2>Jepini emër projektit</h2>
+  <ol>
+    <li>Te <b>Project name</b> shkruani: <code>nektarina-sweets</code> (me shkronja të vogla, pa hapësira).</li>
+    <li>Klikoni <b class="ui">Create project</b>.</li>
+  </ol>
+  <span class="muted">Ky emër bëhet adresa falas e faqes: <b>nektarina-sweets.pages.dev</b>. Nëse e ka zënë dikush tjetër, Cloudflare i shton disa shkronja në fund.</span>
+</div></div>
+
+<div class="step"><div class="num">5</div><div>
+  <h2>Ngarkoni faqen</h2>
+  <ol>
+    <li>Tërhiqni me miun skedarin <code>nektarina-website.zip</code> në kutinë e ngarkimit.</li>
+    <li>Prisni derisa të ngarkohen të gjitha skedarët (rreth 20).</li>
+    <li>Klikoni <b class="ui">Deploy site</b>.</li>
+  </ol>
+  <div class="box ok">✅ Pas pak sekondash faqja është online te <b>https://nektarina-sweets.pages.dev</b>, me HTTPS (dryni 🔒) dhe e shpejtë kudo në botë.</div>
+</div></div>
+
+<div class="step"><div class="num">6</div><div>
+  <h2>Kontrolloni faqen</h2>
+  Hapni linkun në kompjuter dhe <b>në telefon</b>, pastaj provoni:
+  <ul>
+    <li>A dalin logoja dhe të gjitha fotot?</li>
+    <li>Butonat <b>Porosit</b> dhe WhatsApp: a hapet biseda me 045 404 819 me mesazhin gati?</li>
+    <li>Viber, Telefon, Instagram, Facebook, Wolt dhe adresa në Google Maps.</li>
+    <li>Etiketa lart: a tregon "Hapur tani" ose "Mbyllur tani" saktë?</li>
+  </ul>
+</div></div>
+
+<div class="section pb">Pjesa 2: Ndryshimet më vonë</div>
+
+<div class="step"><div class="num">7</div><div>
+  <h2>Si ndryshohet faqja (p.sh. një çmim)</h2>
+  <ol>
+    <li>Ndryshoni skedarin te kompjuteri. Si bëhet është shkruar te <code>README.md</code> brenda zip-it.</li>
+    <li>Bëni zip përsëri <b>përmbajtjen</b> e dosjes: zgjidhni <code>index.html</code>, <code>css</code>, <code>js</code>, <code>img</code>, klikoni me të djathtën dhe zgjidhni <i>Send to → Compressed (zipped) folder</i>.</li>
+    <li>Te Cloudflare hapni projektin <b>nektarina-sweets</b> dhe klikoni <b class="ui">Create deployment</b> (ose <b class="ui">Create new deployment</b>).</li>
+    <li>Tërhiqni zip-in e ri dhe klikoni <b class="ui">Save and Deploy</b>.</li>
+  </ol>
+  <span class="muted">Versionet e vjetra ruhen. Nëse diçka del gabim, te <b class="ui">Deployments</b> mund të ktheheni te versioni i mëparshëm me <b class="ui">Rollback</b>.</span>
+</div></div>
+
+<div class="step"><div class="num">8</div><div>
+  <h2>Fotoja kur ndahet linku (e rëndësishme)</h2>
+  Që kur ta ndani linkun në WhatsApp, Facebook ose Instagram të dalë fotoja me logon:
+  <ol>
+    <li>Hapni <code>index.html</code> me Notepad dhe kërkoni (Ctrl+F): <code>og:image</code></li>
+    <li>Ndryshoni <code>content="img/og-image.jpg"</code> në adresën e plotë:<br><code>content="https://nektarina-sweets.pages.dev/img/og-image.jpg"</code><br><span class="muted">Kur të keni domain-in, vendosni atë, p.sh. https://www.nektarinasweets.com/img/og-image.jpg</span></li>
+    <li>Ruajeni dhe ringarkojeni faqen si te hapi 7.</li>
+  </ol>
+</div></div>
+
+<div class="section">Pjesa 3: Domain-i juaj (opsional)</div>
+
+<div class="step"><div class="num">9</div><div>
+  <h2>Blini domain-in te Cloudflare</h2>
+  Mënyra më e lehtë është ta blini domain-in te vetë Cloudflare, sepse lidhet pa asnjë cilësim tjetër.
+  <ol>
+    <li>Në menunë majtas: <b class="ui">Domain Registration</b> → <b class="ui">Register Domains</b>.</li>
+    <li>Kërkoni emrin, p.sh. <code>nektarinasweets.com</code>, dhe paguajeni me kartë. Për <b>.com</b> kushton rreth 10–11$ në vit, sepse Cloudflare e shet me çmim kostoje.</li>
+  </ol>
+  <div class="box warn">Nëse domain-in e blini <b>diku tjetër</b>, domain-i duhet kaluar te Cloudflare duke ndërruar <i>nameservers</i>. Kjo është pak më teknike, ndaj kërkoni ndihmë për këtë hap.</div>
+</div></div>
+
+<div class="step"><div class="num">10</div><div>
+  <h2>Lidhni domain-in me faqen</h2>
+  <ol>
+    <li>Hapni projektin <b>nektarina-sweets</b> dhe klikoni <b class="ui">Custom domains</b> → <b class="ui">Set up a custom domain</b>.</li>
+    <li>Shkruani <code>nektarinasweets.com</code> → <b class="ui">Continue</b> → <b class="ui">Activate domain</b>.</li>
+    <li>Përsëriteni për <code>www.nektarinasweets.com</code>, që të punojnë të dyja adresat.</li>
+  </ol>
+  <span class="muted">Mund të zgjasë nga disa minuta deri në disa orë. HTTPS vendoset vetë. <b>Mos shtoni regjistra DNS me dorë</b> para këtij hapi, sepse faqja mund të shfaqë gabimin 522.</span>
+</div></div>
+
+<div class="section">Pjesa 4: Pasi faqja të jetë online</div>
+<ul>
+  <li>Vendoseni linkun e faqes në <b>bio të Instagram-it</b> dhe në <b>Facebook</b>.</li>
+  <li>Hapni profilin falas te <b>Google Business Profile</b> (business.google.com), që ëmbëltorja të dalë në Google Maps. Aty shtoni linkun e faqes dhe orarin.</li>
+  <li>Dërgojeni linkun te vetja në WhatsApp dhe shikoni a del fotoja me logon (hapi 8).</li>
+</ul>
+
+<div class="section">Probleme të shpeshta</div>
+<table>
+  <tr><td>Faqja del pa ngjyra ose pa foto</td><td>Ndoshta keni ngarkuar një dosje brenda një dosjeje tjetër. <code>index.html</code> duhet të jetë direkt në zip, jo brenda një dosjeje tjetër. Zip-i që ju është dërguar është i saktë.</td></tr>
+  <tr><td>Ndryshimi nuk duket</td><td>Shtypni <b>Ctrl + F5</b> në kompjuter, ose prisni 1–2 minuta.</td></tr>
+  <tr><td>Domain-i tregon gabimin 522</td><td>Fshini regjistrin DNS që e keni shtuar me dorë dhe shtojeni domain-in vetëm përmes <b class="ui">Custom domains</b> (hapi 10).</td></tr>
+  <tr><td>Nuk e gjeni "Pages"</td><td>Te <b class="ui">Workers &amp; Pages</b> → <b class="ui">Create</b> kërkoni skedën ose linkun "Pages" (hapi 3).</td></tr>
+</table>
+
+<div class="box" style="margin-top:18px">
+  <b>Sa kushton?</b> Cloudflare Pages është <b>falas</b>: deri në 500 publikime në muaj dhe 20.000 skedarë, kurse faqja e Nektarinës ka rreth 20. Paguhet vetëm domain-i, nëse e doni.<br>
+  <b>Faqja mbetet e juaja.</b> Zip-in e keni gjithmonë. Nëse një ditë doni ta ndërroni hostingun, faqja punon kudo pa ndryshime.
+</div>
+
+<div class="foot">Nektarina Sweets · Një ëmbëlsi për ty, një buzëqeshje për dikë tjetër.</div>
+</body>
+</html>
