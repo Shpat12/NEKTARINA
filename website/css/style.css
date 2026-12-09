@@ -300,10 +300,10 @@ footer{background:var(--orange);color:#fff;margin-top:30px;padding:70px 0 40px;b
   .ticker i{font-size:18px}
 }
 
-/* Kush e ka të ndalur lëvizjen në telefon/kompjuter, nuk i sheh animacionet */
+/* Kush e ka të ndalur lëvizjen në Windows/telefon ("Animation effects" off):
+   animacionet mbeten, por pa lëvizjet që përsëriten pa fund. */
 @media (prefers-reduced-motion:reduce){
-  *,*:before,*:after{animation:none !important;transition:none !important}
-  .hero .kick,.hero h1,.hero p,.hero .btns,.stack .a,.stack .b,.sticker{opacity:1}
-  .js .reveal{opacity:1;transform:none}
-  .ticker .track{transform:none}
+  .stack .a img,.stack .b img,.sticker > div{animation:none}
+  .wa-float:before{animation:none}
+  .ticker .track{animation-duration:70s}
 }
