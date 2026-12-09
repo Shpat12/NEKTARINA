@@ -1,0 +1,240 @@
+/* =========================================================
+   Nektarina Sweets — stili i faqes
+   Ngjyrat kryesore janë këtu poshtë (:root). Ndrysho vetëm
+   vlerat nëse do të ndryshosh ngjyrat e faqes.
+   ========================================================= */
+:root{
+  --ink:#2B1A14;      /* kafe e errët (tekst) */
+  --orange:#EE7F4A;   /* portokalli kryesore */
+  --orange2:#F59A6B;  /* portokalli e çelët */
+  --peach:#FFE6D6;    /* pjeshkë */
+  --cream:#FFF6EF;    /* sfondi */
+  --gray:#7A6A63;     /* tekst i dytë */
+  --radius:28px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;letter-spacing:-.03em;line-height:.95}
+.wrap{max-width:1280px;margin:0 auto;padding:0 48px}
+section[id]{scroll-margin-top:20px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .15s ease,box-shadow .15s ease}
+.pill:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(43,26,20,.6)}
+.pill.white{background:#fff;color:var(--ink)}
+.pill.orange{background:var(--orange);color:#fff}
+
+/* ---------- Koka (header) ---------- */
+.top{background:var(--orange);color:#fff;padding-bottom:110px;border-radius:0 0 48px 48px;overflow:hidden}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;flex:none}
+.logo .li{height:64px;width:auto}
+.logo .lw{height:34px;width:auto}
+.links{display:flex;gap:6px;background:rgba(255,255,255,.18);padding:6px;border-radius:999px;font-weight:500;font-size:15px}
+.links a{padding:9px 18px;border-radius:999px;transition:background .15s}
+.links a:hover{background:rgba(255,255,255,.25)}
+.links a.on{background:#fff;color:var(--ink)}
+.menu-btn{display:none;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.2);place-items:center}
+.menu-btn span,.menu-btn span:before,.menu-btn span:after{display:block;width:20px;height:2px;background:#fff;border-radius:2px;position:relative;content:""}
+.menu-btn span:before{position:absolute;top:-6px}
+.menu-btn span:after{position:absolute;top:6px}
+
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding-top:50px}
+.kick{display:inline-block;background:rgba(255,255,255,.2);padding:8px 16px;border-radius:999px;font-weight:600;font-size:14px;margin-bottom:24px}
+.hero h1{font-size:112px;font-weight:800}
+.hero h1 i{font-style:normal;color:var(--ink)}
+.hero p{font-size:20px;max-width:490px;margin:28px 0 34px;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.stack{position:relative;height:560px}
+.stack img{width:100%;height:100%;object-fit:cover}
+.stack .a{position:absolute;right:0;top:0;width:400px;height:470px;border-radius:200px;overflow:hidden;transform:rotate(4deg);border:8px solid #fff}
+.stack .b{position:absolute;left:10px;bottom:0;width:260px;height:260px;border-radius:50%;overflow:hidden;border:8px solid #fff;transform:rotate(-6deg)}
+.sticker{position:absolute;left:20px;top:40px;width:156px;height:156px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;font-family:"Bricolage Grotesque";font-weight:700;font-size:19px;line-height:1.05;transform:rotate(-12deg)}
+.sticker small{display:block;font-size:12.5px;font-family:Inter;font-weight:500;opacity:.8;margin-top:5px}
+
+/* ---------- Seksionet ---------- */
+section{padding:110px 0}
+.shead{text-align:center;margin-bottom:50px}
+.shead h2{font-size:84px;font-weight:800}
+.shead h2 span{color:var(--orange)}
+.shead p{color:var(--gray);margin-top:14px;font-size:18px}
+
+/* Produktet */
+.cats{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:22px}
+.cat{background:#fff;border-radius:var(--radius);padding:12px;display:block;transition:transform .2s ease,box-shadow .2s ease}
+.cat:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(43,26,20,.45)}
+.cat.big{grid-row:span 2}
+.cat .ph{height:210px;border-radius:20px;overflow:hidden}
+.cat.big .ph{height:520px}
+.cat .ph img{width:100%;height:100%;object-fit:cover}
+.cat .tx{padding:14px 8px 4px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.cat h3{font-size:26px;font-weight:700}
+.cat.big h3{font-size:36px}
+.cat p{color:var(--gray);font-size:14px;margin-top:4px}
+.go-btn{flex:none;width:42px;height:42px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:600}
+
+/* Çmimorja */
+.prices{background:var(--peach);border-radius:48px;margin:0 24px}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pc{background:#fff;border-radius:26px;padding:26px 24px 22px;display:flex;flex-direction:column;justify-content:space-between;min-height:230px}
+.pc .n{font-family:"Bricolage Grotesque";font-weight:700;font-size:24px;line-height:1.05}
+.pc .q{color:var(--gray);font-size:14px;margin-top:6px}
+.pc .row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:18px;gap:10px}
+.pc .pr{font-family:"Bricolage Grotesque";font-weight:800;font-size:56px;color:var(--orange);line-height:1}
+.order{background:var(--ink);color:#fff;font-weight:600;font-size:13px;padding:10px 14px;border-radius:999px;white-space:nowrap;transition:background .15s}
+.order:hover{background:var(--orange)}
+.pnote{text-align:center;color:var(--gray);margin-top:30px;font-size:15px}
+.pnote a{color:var(--ink);font-weight:600;border-bottom:1.5px solid currentColor}
+
+/* Misioni */
+.mbox{background:var(--ink);color:#fff;border-radius:40px;display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden}
+.mbox .tx{padding:76px 70px}
+.mbox .k{color:var(--orange2);font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.mbox h2{font-size:72px;font-weight:800;margin-top:16px}
+.mbox h2 span{color:var(--orange2)}
+.mbox p{opacity:.8;font-size:19px;margin-top:24px;max-width:480px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:36px;list-style:none}
+.why li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px 16px;font-size:15px;font-weight:500}
+.mbox .ph{min-height:620px}
+.mbox .ph img{width:100%;height:100%;object-fit:cover}
+
+.donate{margin-top:22px;background:#fff;border:2px dashed #F2C3A8;border-radius:32px;padding:40px 48px;display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center}
+.donate h3{font-size:40px;font-weight:800}
+.donate h3 span{color:var(--orange)}
+.donate p{color:var(--gray);margin-top:10px}
+.donate p a{color:var(--ink);font-weight:600;border-bottom:1.5px solid currentColor}
+.bank{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bank > div{background:var(--cream);border-radius:14px;padding:14px 18px}
+.bank .iban{grid-column:span 2;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bank small{display:block;color:var(--gray);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.bank b{font-size:16px}
+.bank .iban b{font-size:20px;letter-spacing:.04em}
+.copy{background:var(--ink);color:#fff;font-size:13px;font-weight:600;padding:10px 16px;border-radius:999px;white-space:nowrap}
+.copy.ok{background:#2E8B57}
+
+/* Kontakt */
+.ways{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.way{border-radius:30px;padding:34px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s ease}
+a.way:hover{transform:translateY(-4px)}
+.way.o{background:var(--orange);color:#fff}
+.way.p{background:var(--peach)}
+.way.w{background:#fff}
+.way.d{background:var(--ink);color:#fff}
+.way .ic{font-size:36px;line-height:1}
+.way h3{font-size:34px;font-weight:800}
+.way p{font-size:15px;opacity:.8;margin-top:6px}
+.way .go{display:inline-block;margin-top:16px;font-weight:600}
+.way .multi{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.way .multi a{background:#fff;padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px}
+.way .multi a:hover{background:var(--ink);color:#fff}
+
+/* Fundi (footer) */
+footer{background:var(--orange);color:#fff;margin-top:30px;padding:70px 0 40px;border-radius:48px 48px 0 0}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px;align-items:start}
+.flogo{height:230px;width:auto}
+.fcol h4{font-family:"Bricolage Grotesque";font-size:20px;margin-bottom:12px}
+.fcol a,.fcol span{display:block;opacity:.92;margin-bottom:6px;font-size:15px}
+.fcol a:hover{opacity:1;text-decoration:underline}
+.fbottom{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.3);margin-top:50px;padding-top:24px;font-size:14px;opacity:.9}
+
+/* Butoni WhatsApp që rri gjithmonë poshtë djathtas */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:50;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);transition:transform .15s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+
+/* =========================================================
+   Tablet
+   ========================================================= */
+@media (max-width:1100px){
+  .wrap{padding:0 32px}
+  .hero h1{font-size:84px}
+  .stack{height:460px}
+  .stack .a{width:320px;height:390px}
+  .stack .b{width:210px;height:210px}
+  .sticker{width:130px;height:130px;font-size:16px}
+  .shead h2{font-size:64px}
+  .pgrid{grid-template-columns:repeat(2,1fr)}
+  .mbox{grid-template-columns:1fr}
+  .mbox .ph{min-height:360px}
+  .mbox h2{font-size:58px}
+  .donate{grid-template-columns:1fr}
+  .ways{grid-template-columns:repeat(2,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+
+/* =========================================================
+   Telefon
+   ========================================================= */
+@media (max-width:820px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  section{padding:70px 0}
+  .top{padding-bottom:60px;border-radius:0 0 32px 32px}
+  .logo .li{height:50px}
+  .logo .lw{height:26px}
+  .menu-btn{display:grid}
+  .links{display:none;position:absolute;left:16px;right:16px;top:86px;z-index:40;flex-direction:column;background:#fff;color:var(--ink);padding:10px;border-radius:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+  .links.open{display:flex}
+  .links a{padding:14px 18px;font-size:17px}
+  .links a.on{background:var(--peach)}
+  nav{position:relative}
+  nav > .pill{display:none}
+
+  .hero{grid-template-columns:1fr;padding-top:20px}
+  .hero h1{font-size:58px}
+  .hero p{font-size:18px;margin:20px 0 26px}
+  .stack{height:360px;margin-top:10px}
+  .stack .a{width:62%;height:330px}
+  .stack .b{width:44%;height:auto;aspect-ratio:1}
+  .sticker{width:110px;height:110px;font-size:14px;left:0;top:10px}
+  .sticker small{font-size:10px}
+
+  .shead{margin-bottom:34px}
+  .shead h2{font-size:46px}
+  .shead p{font-size:16px}
+  .cats{grid-template-columns:1fr 1fr;gap:14px}
+  .cat.big{grid-column:span 2;grid-row:auto}
+  .cat.big .ph{height:300px}
+  .cat .ph{height:150px}
+  .cat{padding:8px;border-radius:22px}
+  .cat h3{font-size:20px}
+  .cat.big h3{font-size:28px}
+  .cat p{font-size:13px}
+  .cat:not(.big) .go-btn{display:none}
+
+  .prices{margin:0 10px;border-radius:32px}
+  .pgrid{grid-template-columns:1fr 1fr;gap:10px}
+  .pc{min-height:0;padding:18px 16px 16px;border-radius:22px}
+  .pc .n{font-size:19px}
+  .pc .q{font-size:13px}
+  .pc .row{flex-direction:column;align-items:stretch;margin-top:12px}
+  .pc .pr{font-size:38px}
+  .order{text-align:center;padding:11px 12px;margin-top:10px}
+
+  .mbox{border-radius:28px}
+  .mbox .tx{padding:40px 26px}
+  .mbox h2{font-size:42px}
+  .mbox p{font-size:17px}
+  .why{grid-template-columns:1fr}
+  .mbox .ph{min-height:280px}
+  .donate{padding:28px 22px;border-radius:24px}
+  .donate h3{font-size:30px}
+  .bank{grid-template-columns:1fr}
+  .bank .iban{grid-column:auto;flex-direction:column;align-items:flex-start}
+  .bank .iban b{font-size:17px}
+
+  .ways{grid-template-columns:1fr;gap:12px}
+  .way{min-height:0;padding:26px;gap:18px}
+  .way h3{font-size:28px}
+
+  footer{border-radius:32px 32px 0 0;padding:50px 0 100px}
+  .fgrid{grid-template-columns:1fr;gap:28px}
+  .flogo{height:170px}
+  .fbottom{flex-direction:column}
+}
