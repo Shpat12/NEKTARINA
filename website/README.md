@@ -15,20 +15,18 @@ Hapni skedarin `index.html` me dy klikime. Hapet në shfletues (Chrome, Edge…)
 | `js/main.js` | Butonat (WhatsApp, menuja, kopjimi i IBAN-it) |
 | `img/` | Fotot dhe logoja |
 
-## Si ta vendosni në internet (hostimi)
+## Ku është faqja në internet
 
-1. Ngarkoni **të gjithë dosjen** (`index.html`, `css`, `js`, `img`) te hostingu i biznesit, në dosjen kryesore të faqes (zakonisht quhet `public_html` ose `www`).
-2. Strukturën mbajeni siç është. Mos i ndani skedarët nëpër dosje të tjera.
-3. Kur ta keni adresën e faqes, p.sh. `https://www.emri-juaj.com`, hapni `index.html` dhe te rreshti:
-   ```html
-   <meta property="og:image" content="img/og-image.jpg">
-   ```
-   shkruajeni adresën e plotë:
-   ```html
-   <meta property="og:image" content="https://www.emri-juaj.com/img/og-image.jpg">
-   ```
-   Kështu, kur e ndani linkun në WhatsApp, Facebook ose Instagram, del foto me logon.
-4. Linkun e faqes vendoseni në bio të Instagram-it dhe në Facebook.
+Faqja është publikuar në **Cloudflare** (falas), te adresa:
+**https://www.nektarinasweets.workers.dev**
+
+Llogaria e Cloudflare-it është e lidhur me emailin e Nektarinës.
+
+**Si ndryshohet faqja online:** ndryshoni skedarët këtu, bëni zip përsëri përmbajtjen e dosjes (`index.html`, `css`, `js`, `img`) dhe ngarkojeni përsëri te Cloudflare, te Worker-i `www`. Hapat e plotë janë te udhëzimi PDF për Cloudflare.
+
+**Nëse e ndërroni adresën** (p.sh. kur të blini domain-in `nektarinasweets.com`): hapni `index.html`, kërkoni (Ctrl+F) `https://www.nektarinasweets.workers.dev/` dhe ndërrojeni me adresën e re **në të gjitha vendet**. Janë 5 vende në krye të faqes. Kështu, kur ndahet linku në WhatsApp, Facebook ose Instagram, del fotoja me logon.
+
+Faqja punon edhe në çdo hosting tjetër: ngarkohet e gjithë dosja ashtu siç është.
 
 ## Ndryshime të shpeshta
 
