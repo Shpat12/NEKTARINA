@@ -27,59 +27,79 @@
   .links a.on{background:#fff;color:var(--ink)}
 
   .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding-top:50px}
-  .hero h1{font-size:118px;font-weight:800}
+  .kick{display:inline-block;background:rgba(255,255,255,.2);padding:8px 16px;border-radius:999px;font-weight:600;font-size:14px;margin-bottom:24px}
+  .hero h1{font-size:112px;font-weight:800}
   .hero h1 i{font-style:normal;color:var(--ink)}
-  .hero p{font-size:20px;max-width:470px;margin:28px 0 34px;opacity:.95}
+  .hero p{font-size:20px;max-width:490px;margin:28px 0 34px;opacity:.95}
   .hero .btns{display:flex;gap:12px}
   .stack{position:relative;height:560px}
   .stack .a{position:absolute;right:0;top:0;width:400px;height:470px;border-radius:200px;overflow:hidden;transform:rotate(4deg);border:8px solid #fff}
   .stack .b{position:absolute;left:10px;bottom:0;width:260px;height:260px;border-radius:50%;overflow:hidden;border:8px solid #fff;transform:rotate(-6deg)}
-  .sticker{position:absolute;left:40px;top:40px;width:150px;height:150px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;font-family:"Bricolage Grotesque";font-weight:700;font-size:20px;line-height:1.05;transform:rotate(-12deg)}
-  .sticker small{display:block;font-size:13px;font-family:Inter;font-weight:500;opacity:.8;margin-top:4px}
+  .sticker{position:absolute;left:20px;top:40px;width:156px;height:156px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;font-family:"Bricolage Grotesque";font-weight:700;font-size:19px;line-height:1.05;transform:rotate(-12deg)}
+  .sticker small{display:block;font-size:12.5px;font-family:Inter;font-weight:500;opacity:.8;margin-top:5px}
 
   section{padding:110px 0}
   .shead{text-align:center;margin-bottom:50px}
   .shead h2{font-size:84px;font-weight:800}
   .shead h2 span{color:var(--orange)}
-  .shead p{color:var(--gray);margin-top:14px}
-  .chips{display:flex;gap:10px;justify-content:center;margin-top:26px}
-  .chips span{padding:10px 20px;border-radius:999px;background:#fff;font-weight:500;font-size:15px;border:1px solid #F1DDD0}
-  .chips span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .shead p{color:var(--gray);margin-top:14px;font-size:18px}
 
-  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-  .card{background:#fff;border-radius:28px;padding:12px 12px 20px}
-  .card .ph{height:250px;border-radius:20px;overflow:hidden;position:relative}
-  .card .lbl{position:absolute;top:12px;left:12px;background:#fff;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600}
-  .card .tx{padding:16px 8px 0;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
-  .card h3{font-size:25px;font-weight:700}
-  .card p{color:var(--gray);font-size:14px;margin-top:6px}
-  .plus{flex:none;width:42px;height:42px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:600}
-  .pr{display:inline-block;margin-top:10px;font-weight:700;color:var(--orange);font-size:15px}
+  .cats{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:22px;align-items:stretch}
+  .cat{background:#fff;border-radius:28px;padding:12px}
+  .cat.big{grid-row:span 2}
+  .cat .ph{height:210px;border-radius:20px;overflow:hidden;position:relative}
+  .cat.big .ph{height:520px}
+  .cat .lbl{position:absolute;top:12px;left:12px;background:#fff;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600}
+  .cat .tx{padding:14px 8px 4px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .cat h3{font-size:26px;font-weight:700}
+  .cat.big h3{font-size:36px}
+  .cat p{color:var(--gray);font-size:14px;margin-top:4px}
+  .plus{flex:none;width:42px;height:42px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:600}
 
-  .mission{padding:0 0 110px}
-  .mbox{background:var(--ink);color:#fff;border-radius:40px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
-  .mbox .tx{padding:80px 70px}
-  .mbox h2{font-size:78px;font-weight:800}
+  .prices{background:var(--peach);border-radius:48px;margin:0 24px}
+  .pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .pc{background:#fff;border-radius:26px;padding:26px 24px;position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:200px}
+  .pc .n{font-family:"Bricolage Grotesque";font-weight:700;font-size:24px;line-height:1.05}
+  .pc .q{color:var(--gray);font-size:14px;margin-top:6px}
+  .pc .pr{font-family:"Bricolage Grotesque";font-weight:800;font-size:56px;color:var(--orange);line-height:1;margin-top:18px}
+  .pc.hot{background:var(--ink);color:#fff}
+  .pc.hot .q{color:#C9B4AA}
+  .pc.hot .pr{color:var(--orange2)}
+  .pc .badge{position:absolute;top:-12px;right:20px;background:var(--orange);color:#fff;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px}
+  .pnote{text-align:center;color:var(--gray);margin-top:30px;font-size:15px}
+
+  .mbox{background:var(--ink);color:#fff;border-radius:40px;display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden}
+  .mbox .tx{padding:76px 70px}
+  .mbox .k{color:var(--orange2);font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+  .mbox h2{font-size:72px;font-weight:800;margin-top:16px}
   .mbox h2 span{color:var(--orange2)}
-  .mbox p{opacity:.8;font-size:19px;margin-top:26px;max-width:460px}
-  .nums{display:flex;gap:40px;margin-top:44px}
-  .nums b{display:block;font-family:"Bricolage Grotesque";font-size:48px;color:var(--orange2);font-weight:800;line-height:1}
-  .nums small{opacity:.7;font-size:14px}
-  .mbox .ph{min-height:560px}
+  .mbox p{opacity:.8;font-size:19px;margin-top:24px;max-width:480px}
+  .why{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:36px}
+  .why div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px 16px;font-size:15px;font-weight:500}
+  .mbox .ph{min-height:620px}
 
-  .order h2{font-size:84px}
-  .ways{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .way{border-radius:32px;padding:40px;min-height:270px;display:flex;flex-direction:column;justify-content:space-between}
+  .donate{margin-top:22px;background:#fff;border:2px dashed #F2C3A8;border-radius:32px;padding:40px 48px;display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center}
+  .donate h3{font-size:40px;font-weight:800}
+  .donate h3 span{color:var(--orange)}
+  .donate p{color:var(--gray);margin-top:10px}
+  .bank{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .bank div{background:var(--cream);border-radius:14px;padding:14px 18px}
+  .bank small{display:block;color:var(--gray);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  .bank b{font-size:16px}
+
+  .ways{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .way{border-radius:30px;padding:34px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between}
   .way.o{background:var(--orange);color:#fff}
   .way.p{background:var(--peach)}
   .way.w{background:#fff}
-  .way .ic{font-size:40px}
-  .way h3{font-size:40px;font-weight:800}
-  .way p{font-size:16px;opacity:.8;margin-top:6px}
-  .way .go{margin-top:18px;font-weight:600}
+  .way.d{background:var(--ink);color:#fff}
+  .way .ic{font-size:36px}
+  .way h3{font-size:34px;font-weight:800}
+  .way p{font-size:15px;opacity:.8;margin-top:6px}
+  .way .go{margin-top:16px;font-weight:600}
 
   footer{background:var(--orange);color:#fff;margin-top:30px;padding:70px 0 40px;border-radius:48px 48px 0 0}
-  .big{font-family:"Bricolage Grotesque";font-weight:800;font-size:200px;letter-spacing:-.05em;line-height:.85}
+  .bigname{font-family:"Bricolage Grotesque";font-weight:800;font-size:200px;letter-spacing:-.05em;line-height:.85}
   .frow{display:flex;justify-content:space-between;margin-top:40px;font-size:15px;opacity:.9}
 </style>
 </head>
@@ -88,19 +108,20 @@
   <div class="wrap">
     <nav>
       <a class="logo" href="#">nektarina<span>.</span></a>
-      <div class="links"><a class="on" href="#">Kreu</a><a href="#">Produktet</a><a href="#">Misioni</a><a href="#">Kontakt</a></div>
-      <a class="pill" href="#">Porosit në Wolt →</a>
+      <div class="links"><a class="on" href="#">Kreu</a><a href="#">Produktet</a><a href="#">Çmimorja</a><a href="#">Misioni</a><a href="#">Kontakt</a></div>
+      <a class="pill" href="#">Porosit tani →</a>
     </nav>
     <div class="hero">
       <div>
-        <h1>E ëmbël.<br>E freskët.<br><i>Me zemër.</i></h1>
-        <p>Bakllava, trileçe, torta e biskota — të bëra me dorë në Prishtinë. Çdo porosi ndihmon një familje në nevojë.</p>
-        <div class="btns"><a class="pill" href="#">Shiko produktet</a><a class="pill white" href="#">Na shkruaj në DM</a></div>
+        <span class="kick">Traditë · Cilësi · Zemër</span>
+        <h1>E ëmbël.<br>Artizanale.<br><i>Me zemër.</i></h1>
+        <p>Ëmbëlsira artizanale me përkushtim, shije të veçantë dhe prezantim elegant që lë mbresë. Çdo porosi ndihmon familjet në nevojë.</p>
+        <div class="btns"><a class="pill" href="#">Shiko çmimoren</a><a class="pill white" href="#">Na shkruaj në DM</a></div>
       </div>
       <div class="stack">
-        <div class="a"><img src="img/trileqe.jpg" alt=""></div>
-        <div class="b"><img src="img/bakllava.jpg" alt=""></div>
-        <div class="sticker"><div>Pa aditivë<br>shtues<small>🌿 100% me dorë</small></div></div>
+        <div class="a"><img src="img/bakllava-arra.jpg" alt=""></div>
+        <div class="b"><img src="img/trileqe.jpg" alt=""></div>
+        <div class="sticker"><div>Pa aditivë<br>e konservues<small>🌿 Përbërës të zgjedhur</small></div></div>
       </div>
     </div>
   </div>
@@ -110,50 +131,77 @@
   <div class="wrap">
     <div class="shead">
       <h2>Çka ke <span>qejf</span> sot?</h2>
-      <p>Disa nga ëmbëlsirat që porositen më shumë.</p>
-      <div class="chips"><span class="on">Të gjitha</span><span>Tradicionale</span><span>Torta</span><span>Biskota</span><span>Kuti dhurate</span></div>
+      <p>Bakllava, trileçe, biskota, torte dhe ëmbëlsira me porosi.</p>
     </div>
-    <div class="grid">
-      <div class="card"><div class="ph"><img src="img/bakllava-arra.jpg" alt=""><span class="lbl">⭐ Më e shitura</span></div><div class="tx"><div><h3>Bakllava</h3><p>Petë pas pete, me arra.</p><span class="pr">Me porosi</span></div><span class="plus">+</span></div></div>
-      <div class="card"><div class="ph"><img src="img/trileqe-tepsi.jpg" alt=""></div><div class="tx"><div><h3>Trileçe</h3><p>E butë, me karamel.</p><span class="pr">nga 8.99€</span></div><span class="plus">+</span></div></div>
-      <div class="card"><div class="ph"><img src="img/mix-shijeve.jpg" alt=""><span class="lbl">19 copë</span></div><div class="tx"><div><h3>Mix i shijeve</h3><p>Gati për mysafirë.</p><span class="pr">14.99€</span></div><span class="plus">+</span></div></div>
-      <div class="card"><div class="ph"><img src="img/torta-stitch.jpg" alt=""></div><div class="tx"><div><h3>Torta me porosi</h3><p>Me temën që do ti.</p><span class="pr">Sipas dëshirës</span></div><span class="plus">+</span></div></div>
-      <div class="card"><div class="ph"><img src="img/biskota-tershere.jpg" alt=""><span class="lbl">🍯 Me mjaltë</span></div><div class="tx"><div><h3>Biskota me tërshërë</h3><p>Pa sheqer artificial.</p><span class="pr">Me porosi</span></div><span class="plus">+</span></div></div>
-      <div class="card"><div class="ph"><img src="img/pjeshka.jpg" alt=""></div><div class="tx"><div><h3>Pjeshka</h3><p>Klasikja që e duan të gjithë.</p><span class="pr">Me porosi</span></div><span class="plus">+</span></div></div>
-      <div class="card"><div class="ph"><img src="img/biskota-zemra.jpg" alt=""></div><div class="tx"><div><h3>Zemra me çokollatë</h3><p>Për kafen tënde.</p><span class="pr">Me porosi</span></div><span class="plus">+</span></div></div>
-      <div class="card"><div class="ph"><img src="img/sweet-duo.jpg" alt=""><span class="lbl">🎁 Dhuratë</span></div><div class="tx"><div><h3>Kuti dhurate</h3><p>Shije të ndryshme.</p><span class="pr">Me porosi</span></div><span class="plus">+</span></div></div>
+    <div class="cats">
+      <div class="cat big"><div class="ph"><img src="img/bakllava.jpg" alt=""><span class="lbl">⭐ Më e kërkuara</span></div><div class="tx"><div><h3>Bakllava</h3><p>Petë pas pete — klasike me arra dhe shije tradicionale.</p></div><span class="plus">→</span></div></div>
+      <div class="cat"><div class="ph"><img src="img/trileqe-tepsi.jpg" alt=""></div><div class="tx"><div><h3>Trileçe</h3><p>E butë, me karamel.</p></div><span class="plus">→</span></div></div>
+      <div class="cat"><div class="ph"><img src="img/biskota-zemra.jpg" alt=""></div><div class="tx"><div><h3>Biskota</h3><p>Të freskëta, për kafen tënde.</p></div><span class="plus">→</span></div></div>
+      <div class="cat"><div class="ph"><img src="img/torta-lule.jpg" alt=""></div><div class="tx"><div><h3>Torte</h3><p>Për ditëlindje e festa.</p></div><span class="plus">→</span></div></div>
+      <div class="cat"><div class="ph"><img src="img/torta-stitch.jpg" alt=""><span class="lbl">✨ Me temën tënde</span></div><div class="tx"><div><h3>Me porosi</h3><p>Me emër, temë ose dedikim.</p></div><span class="plus">→</span></div></div>
     </div>
   </div>
 </section>
 
-<div class="mission">
+<section class="prices">
+  <div class="wrap">
+    <div class="shead">
+      <h2>Çmimorja</h2>
+      <p>Zgjidh pakon sipas rastit — nga një kafe me shoqe, deri te eventet e mëdha.</p>
+    </div>
+    <div class="pgrid">
+      <div class="pc"><div><div class="n">Porcioni i vogël</div><div class="q">12 pjesë</div></div><div class="pr">7€</div></div>
+      <div class="pc hot"><span class="badge">Më e shitura</span><div><div class="n">Mix i shijeve</div><div class="q">19 pjesë</div></div><div class="pr">15€</div></div>
+      <div class="pc"><div><div class="n">Trileçe</div><div class="q">30 pjesë</div></div><div class="pr">24€</div></div>
+      <div class="pc"><div><div class="n">Shije tradicionale</div><div class="q">40 pjesë</div></div><div class="pr">25€</div></div>
+      <div class="pc"><div><div class="n">Klasike me arra</div><div class="q">48 pjesë</div></div><div class="pr">30€</div></div>
+      <div class="pc"><div><div class="n">Pako familjare</div><div class="q">60 pjesë</div></div><div class="pr">40€</div></div>
+      <div class="pc"><div><div class="n">Pako për festa</div><div class="q">70 pjesë</div></div><div class="pr">45€</div></div>
+      <div class="pc"><div><div class="n">Pako për evente të mëdha</div><div class="q">120 pjesë</div></div><div class="pr">70€</div></div>
+    </div>
+    <div class="pnote">Torte dhe ëmbëlsira me porosi — çmimi sipas dëshirës. Na shkruaj në DM.</div>
+  </div>
+</section>
+
+<section>
   <div class="wrap">
     <div class="mbox">
       <div class="tx">
+        <div class="k">Misioni ynë</div>
         <h2>Ti shijon. <span>Dikush tjetër buzëqesh.</span></h2>
-        <p>Ëmbëlsirat tona i bëjnë nëna vetëushqyese. Me çdo blerje, ti i ndihmon ato të krijojnë mundësi për veten dhe familjet e tyre.</p>
-        <div class="nums"><div><b>100%</b><small>me dorë</small></div><div><b>0</b><small>aditivë shtues</small></div><div><b>1 = 1</b><small>porosi = ndihmë</small></div></div>
+        <p>Nektarina Sweets është një pastiçeri sociale. Çdo porosi mbështet misionin e Fondacionit Freskia dhe ndihmon drejtpërdrejt familjet në nevojë.</p>
+        <div class="why"><div>🧡 Mision social dhe bamirësi</div><div>🌿 Pa aditivë dhe konservues</div><div>🥜 Përbërës të zgjedhur</div><div>🤎 Shije artizanale</div></div>
       </div>
       <div class="ph"><img src="img/pete.jpg" alt=""></div>
     </div>
+    <div class="donate">
+      <div><h3>Ndihmo <span>Fondacionin Freskia</span></h3><p>Mund të ndihmosh edhe drejtpërdrejt, pa bërë porosi.</p></div>
+      <div class="bank">
+        <div><small>Banka</small><b>NLB Bank</b></div>
+        <div><small>SWIFT</small><b>NLPRXKPR</b></div>
+        <div><small>IBAN</small><b>XK05 •••• •••• •••• ••••</b></div>
+        <div><small>Kontakt</small><b>+383 45 100 231</b></div>
+      </div>
+    </div>
   </div>
-</div>
+</section>
 
-<section class="order" style="padding-top:0">
+<section style="padding-top:0">
   <div class="wrap">
     <div class="shead"><h2>Porosit si të <span>duash</span></h2></div>
     <div class="ways">
-      <div class="way o"><div class="ic">💌</div><div><h3>Instagram</h3><p>Na shkruaj në DM — përgjigjemi shpejt.</p><div class="go">@nektarinasweets →</div></div></div>
-      <div class="way p"><div class="ic">📞</div><div><h3>Telefon</h3><p>Për porosi e torta me temë.</p><div class="go">045 404 819 →</div></div></div>
-      <div class="way w"><div class="ic">🛵</div><div><h3>Wolt</h3><p>Porosit online, merre në derë.</p><div class="go">Nektarina Sweets →</div></div></div>
+      <div class="way o"><div class="ic">📷</div><div><h3>Instagram</h3><p>Na shkruaj në DM.</p><div class="go">@nektarinasweets →</div></div></div>
+      <div class="way p"><div class="ic">📞</div><div><h3>Telefon</h3><p>Thirr ose shkruaj.</p><div class="go">045 404 819 →</div></div></div>
+      <div class="way w"><div class="ic">💬</div><div><h3>Facebook</h3><p>Na gjen në Facebook.</p><div class="go">Nektarina Sweets →</div></div></div>
+      <div class="way d"><div class="ic">🛵</div><div><h3>Wolt</h3><p>Porosit online.</p><div class="go">Nektarina Sweets →</div></div></div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div class="big">nektarina.</div>
-    <div class="frow"><span>Rruga Kosturi, Arbëri, Prishtinë</span><span>045 404 819</span><span>@nektarinasweets</span><span>© 2026</span></div>
+    <div class="bigname">nektarina.</div>
+    <div class="frow"><span>Rruga Kosturi, Arbëri, Prishtinë</span><span>045 404 819</span><span>@nektarinasweets</span><span>fondacionifreskia.org</span><span>© 2026</span></div>
   </div>
 </footer>
 </body>
