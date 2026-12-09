@@ -45,16 +45,28 @@ document.querySelectorAll('[data-copy]').forEach(function (b) {
 });
 
 // 4) Ngjyros linkun e menusë për pjesën ku je.
+//    Pozicionet ruhen një herë dhe kontrollohen një herë për çdo pamje, që scroll-i të jetë i butë.
 var links = menu.querySelectorAll('a');
 var sections = Array.prototype.map.call(links, function (a) {
   return document.querySelector(a.getAttribute('href'));
 });
+var tops = [], current = -1, ticking = false;
+function measure() { tops = sections.map(function (s) { return s ? s.getBoundingClientRect().top + window.scrollY : 0; }); }
 function markActive() {
-  var y = window.scrollY + 200, current = 0;
-  sections.forEach(function (s, i) { if (s && s.offsetTop <= y) current = i; });
-  links.forEach(function (a, i) { a.classList.toggle('on', i === current); });
+  ticking = false;
+  var y = window.scrollY + 200, c = 0;
+  tops.forEach(function (t, i) { if (t <= y) c = i; });
+  if (c !== current) {
+    current = c;
+    links.forEach(function (a, i) { a.classList.toggle('on', i === c); });
+  }
 }
-window.addEventListener('scroll', markActive, { passive: true });
+measure();
+window.addEventListener('load', function () { measure(); markActive(); });
+window.addEventListener('resize', measure);
+window.addEventListener('scroll', function () {
+  if (!ticking) { ticking = true; requestAnimationFrame(markActive); }
+}, { passive: true });
 
 // 5) Viti në fund të faqes.
 document.getElementById('viti').textContent = new Date().getFullYear();
@@ -92,26 +104,4 @@ document.getElementById('viti').textContent = new Date().getFullYear();
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   els.forEach(function (el) { io.observe(el); });
-})();
-
-// 7) Kur pajisja nuk i lejon animacionet: në vend të tyre trego foton që lëviz.
-(function () {
-  var stack = document.querySelector('.stack');
-  var rm = window.matchMedia('(prefers-reduced-motion: reduce)');
-  function update() {
-    if (rm.matches) {
-      if (!stack.querySelector('.stack-anim')) {
-        var img = new Image();
-        img.src = 'img/hero-anim.webp';
-        img.alt = '';
-        img.className = 'stack-anim';
-        stack.appendChild(img);
-      }
-      stack.classList.add('has-anim');
-    } else {
-      stack.classList.remove('has-anim');
-    }
-  }
-  update();
-  if (rm.addEventListener) rm.addEventListener('change', update); else rm.addListener(update);
 })();
