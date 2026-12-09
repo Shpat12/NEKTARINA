@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nektarina Sweets — Versioni 1: E butë</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FBF2EC; --blush:#F4DDD1; --peach:#EBC2AE; --copper:#B06F55; --brown:#5B3A2E; --text:#4A3129; --muted:#8B6E63; --white:#FFFDFB;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;font-size:17px;line-height:1.6}
+  img{display:block;width:100%;height:100%;object-fit:cover}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+  h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:600;color:var(--brown);line-height:1.1}
+  .eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--copper);font-weight:600}
+  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+  .btn-dark{background:var(--brown);color:#fff}
+  .btn-line{border:1.5px solid var(--brown);color:var(--brown)}
+
+  .topbar{background:var(--brown);color:#F4DDD1;font-size:13px;text-align:center;padding:9px;letter-spacing:.04em}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  .logo{display:flex;align-items:center;gap:12px;color:var(--copper);text-decoration:none}
+  .logo svg{width:46px;height:50px}
+  .logo b{display:block;font-family:"Cormorant Garamond",serif;font-size:26px;letter-spacing:.24em;color:var(--brown);font-weight:600;line-height:1}
+  .logo small{display:block;font-size:10px;letter-spacing:.5em;color:var(--copper);text-transform:uppercase;margin-top:3px}
+  .links{display:flex;gap:38px;font-size:15px;font-weight:500}
+  .links a{color:var(--text);text-decoration:none}
+
+  .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center;padding:50px 0 100px}
+  .hero h1{font-size:68px;margin:18px 0 22px}
+  .hero h1 em{font-style:italic;color:var(--copper)}
+  .hero p{font-size:19px;color:var(--muted);max-width:470px;margin-bottom:34px}
+  .hero .btns{display:flex;gap:14px}
+  .hero-img{position:relative;height:540px}
+  .hero-img .big{position:absolute;inset:0 0 0 60px;border-radius:240px 240px 24px 24px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(91,58,46,.45)}
+  .hero-img .small{position:absolute;left:0;bottom:-40px;width:210px;height:210px;border-radius:50%;overflow:hidden;border:8px solid var(--bg)}
+  .badge{position:absolute;right:-14px;top:70px;background:var(--white);padding:14px 20px;border-radius:16px;box-shadow:0 12px 30px -12px rgba(91,58,46,.35);font-size:14px}
+  .badge b{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--brown)}
+
+  section{padding:90px 0}
+  .head{text-align:center;margin-bottom:54px}
+  .head h2{font-size:52px;margin-top:10px}
+  .head p{color:var(--muted);margin-top:10px}
+
+  .products{background:var(--white)}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+  .card{background:var(--bg);border-radius:22px;overflow:hidden}
+  .card .ph{height:230px}
+  .card .tx{padding:20px 22px 24px}
+  .card h3{font-size:26px}
+  .card p{font-size:14.5px;color:var(--muted);margin:6px 0 14px;min-height:46px}
+  .price{font-weight:600;color:var(--copper);font-size:15px}
+
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+  .about .ph{height:520px;border-radius:24px;overflow:hidden}
+  .about h2{font-size:50px;margin:12px 0 22px}
+  .about p{color:var(--muted);margin-bottom:16px;font-size:18px}
+  .quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:28px;color:var(--copper);margin:26px 0;line-height:1.3}
+  .vals{display:flex;gap:14px;margin-top:28px}
+  .vals span{background:var(--blush);padding:10px 18px;border-radius:999px;font-size:14px;font-weight:500;color:var(--brown)}
+
+  .order{background:var(--blush)}
+  .ways{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .way{background:var(--white);border-radius:22px;padding:38px 32px;text-align:center}
+  .way .ic{width:58px;height:58px;border-radius:50%;background:var(--bg);display:grid;place-items:center;margin:0 auto 18px;font-size:26px}
+  .way h3{font-size:28px}
+  .way p{color:var(--muted);font-size:15px;margin:6px 0 18px}
+  .way strong{color:var(--brown)}
+
+  footer{background:var(--brown);color:#E9CFC2;padding:60px 0 34px;font-size:15px}
+  .foot{display:flex;justify-content:space-between;align-items:flex-start}
+  footer .logo b{color:#fff}
+  footer .logo{color:var(--peach)}
+  .foot p{max-width:330px;margin-top:16px;opacity:.85}
+  .fcol h4{font-family:"Cormorant Garamond",serif;color:#fff;font-size:22px;margin-bottom:10px;font-weight:600}
+  .copy{border-top:1px solid rgba(255,255,255,.15);margin-top:46px;padding-top:22px;font-size:13px;opacity:.7;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="topbar">📍 Arbëri, Prishtinë &nbsp;·&nbsp; Porosi: 045 404 819 &nbsp;·&nbsp; Tani edhe në Wolt</div>
+
+<div class="wrap">
+  <nav>
+    <a class="logo" href="#">
+      <svg viewBox="0 0 60 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M30 16C18 5 2 13 4 33c2 18 16 27 26 27s24-9 26-27C58 13 42 5 30 16Z"/><path d="M30 16c0-6 2-10 5-13"/><path d="M33 9c4-6 11-7 15-5-3 6-10 8-15 5Z" fill="currentColor" stroke="none"/><text x="30" y="48" text-anchor="middle" font-family="Cormorant Garamond" font-size="32" fill="#5B3A2E" stroke="none">N</text></svg>
+      <span><b>NEKTARINA</b><small>Sweets</small></span>
+    </a>
+    <div class="links"><a href="#">Produktet</a><a href="#">Rreth nesh</a><a href="#">Si të porosisësh</a></div>
+    <a class="btn btn-dark" href="#">Porosit tani</a>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Traditë · Cilësi · Zemër</div>
+      <h1>Një ëmbëlsi për ty, <em>një buzëqeshje</em> për dikë tjetër.</h1>
+      <p>Bakllava, trileçe, torta dhe biskota — të bëra me dorë në Prishtinë, me përbërës të zgjedhur dhe pa aditivë shtues.</p>
+      <div class="btns"><a class="btn btn-dark" href="#">Shiko produktet</a><a class="btn btn-line" href="#">Na shkruaj në DM</a></div>
+    </div>
+    <div class="hero-img">
+      <div class="big"><img src="img/hero-kuti.jpg" alt=""></div>
+      <div class="small"><img src="img/bakllava.jpg" alt=""></div>
+      <div class="badge"><b>100% me dorë</b>Çdo ditë të freskëta</div>
+    </div>
+  </div>
+</div>
+
+<section class="products">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Ëmbëlsirat tona</div>
+      <h2>Zgjidh shijen tënde</h2>
+      <p>Disa nga ato që njerëzit i porosisin më shumë.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="ph"><img src="img/bakllava-arra.jpg" alt=""></div><div class="tx"><h3>Bakllava</h3><p>Petë pas pete, me arra dhe shurup të lehtë.</p><span class="price">Me porosi</span></div></div>
+      <div class="card"><div class="ph"><img src="img/trileqe.jpg" alt=""></div><div class="tx"><h3>Trileçe</h3><p>E butë, me karamel, pa aditivë shtues.</p><span class="price">M 8.99€ · XL 12.99€</span></div></div>
+      <div class="card"><div class="ph"><img src="img/mix-shijeve.jpg" alt=""></div><div class="tx"><h3>Mix i shijeve</h3><p>19 copë nga ëmbëlsirat më të dashura.</p><span class="price">14.99€</span></div></div>
+      <div class="card"><div class="ph"><img src="img/torta-stitch.jpg" alt=""></div><div class="tx"><h3>Torta me porosi</h3><p>Për ditëlindje e festa, me temën që do ti.</p><span class="price">Sipas dëshirës</span></div></div>
+      <div class="card"><div class="ph"><img src="img/biskota-tershere.jpg" alt=""></div><div class="tx"><h3>Biskota me tërshërë</h3><p>Pa sheqer artificial, me mjaltë natyral.</p><span class="price">Me porosi</span></div></div>
+      <div class="card"><div class="ph"><img src="img/pjeshka.jpg" alt=""></div><div class="tx"><h3>Pjeshka</h3><p>Ëmbëlsira e vjetër që e duan të gjithë.</p><span class="price">Me porosi</span></div></div>
+      <div class="card"><div class="ph"><img src="img/biskota-zemra.jpg" alt=""></div><div class="tx"><h3>Zemra me çokollatë</h3><p>Biskota të freskëta, gati për kafen tënde.</p><span class="price">Me porosi</span></div></div>
+      <div class="card"><div class="ph"><img src="img/sweet-duo.jpg" alt=""></div><div class="tx"><h3>Kuti dhurate</h3><p>Shije të ndryshme, të paketuara bukur.</p><span class="price">Me porosi</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <div class="ph"><img src="img/pete.jpg" alt=""></div>
+    <div>
+      <div class="eyebrow">Rreth nesh</div>
+      <h2>Më shumë se një ëmbëlsirë</h2>
+      <p>Te Nektarina çdo ëmbëlsirë bëhet me durim e me duar që e njohin zanatin. Pas këtyre shijeve qëndrojnë nëna vetëushqyese, që me punën e tyre krijojnë mundësi për veten dhe familjet e tyre.</p>
+      <div class="quote">“Ti shijon. Dikush tjetër buzëqesh.”</div>
+      <p>Çdo porosi që vjen në sofrën tënde bëhet një ndihmë për sofrën e një familjeje në nevojë.</p>
+      <div class="vals"><span>🤎 Me dorë</span><span>🌿 Pa aditivë shtues</span><span>🧡 Çdo porosi ndihmon</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="order">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Porosit</div>
+      <h2>Si të porosisësh</h2>
+    </div>
+    <div class="ways">
+      <div class="way"><div class="ic">💌</div><h3>Instagram</h3><p>Na shkruaj në DM dhe të përgjigjemi shpejt.</p><strong>@nektarinasweets</strong></div>
+      <div class="way"><div class="ic">📞</div><h3>Telefon</h3><p>Thirr ose shkruaj për porosi dhe torta.</p><strong>045 404 819</strong></div>
+      <div class="way"><div class="ic">🛵</div><h3>Wolt</h3><p>Porosit online dhe merre në derë.</p><strong>Nektarina Sweets</strong></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#">
+          <svg viewBox="0 0 60 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M30 16C18 5 2 13 4 33c2 18 16 27 26 27s24-9 26-27C58 13 42 5 30 16Z"/><path d="M30 16c0-6 2-10 5-13"/><path d="M33 9c4-6 11-7 15-5-3 6-10 8-15 5Z" fill="currentColor" stroke="none"/><text x="30" y="48" text-anchor="middle" font-family="Cormorant Garamond" font-size="32" fill="#fff" stroke="none">N</text></svg>
+          <span><b>NEKTARINA</b><small>Sweets</small></span>
+        </a>
+        <p>Një ëmbëlsi për ty, një buzëqeshje për dikë tjetër.</p>
+      </div>
+      <div class="fcol"><h4>Na gjeni</h4>Rruga Kosturi, Arbëri<br>10000 Prishtinë</div>
+      <div class="fcol"><h4>Kontakt</h4>045 404 819<br>@nektarinasweets</div>
+      <div class="fcol"><h4>Porosit</h4>Instagram DM<br>Wolt</div>
+    </div>
+    <div class="copy">© 2026 Nektarina Sweets · Prishtinë</div>
+  </div>
+</footer>
+</body>
+</html>
