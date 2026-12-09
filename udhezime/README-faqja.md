@@ -2,7 +2,7 @@
 
 Dosja `website` është faqja e plotë. Kur e ngarkoni online, ngarkoni **vetëm** përmbajtjen e saj: `index.html`, `css`, `js`, `img`. Ky udhëzim mbetet jashtë faqes.
 
-Faqja  Nuk ka nevojë për program apo databazë, sepse janë vetëm skedarë të thjeshtë.
+Faqja nuk ka nevojë për program apo databazë, sepse janë vetëm skedarë të thjeshtë.
 
 ## Si ta shikoni në kompjuter
 
