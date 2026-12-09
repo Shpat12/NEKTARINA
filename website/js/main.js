@@ -1,5 +1,9 @@
 // Nektarina Sweets — pak JavaScript për butonat e faqes.
 
+// ORARI i punës (për etiketën "Hapur / Mbyllur tani" lart në faqe).
+// Ditët: 0 = E Diel, 1 = E Hënë, 2 = E Martë, 3 = E Mërkurë, 4 = E Enjte, 5 = E Premte, 6 = E Shtunë.
+var ORARI = { dite: [2, 3, 4, 5, 6], hapet: '08:00', mbyllet: '15:00' };
+
 // Numri i WhatsApp-it (me +383, pa zero në fillim dhe pa hapësira).
 var WHATSAPP = '38345404819';
 
@@ -104,4 +108,42 @@ document.getElementById('viti').textContent = new Date().getFullYear();
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   els.forEach(function (el) { io.observe(el); });
+})();
+
+// 7) Etiketa "Hapur tani / Mbyllur tani" sipas orës së Kosovës.
+(function () {
+  var el = document.getElementById('statusi');
+  if (!el || !window.Intl) return;
+  var emrat = ['të Dielën', 'të Hënën', 'të Martën', 'të Mërkurën', 'të Enjten', 'të Premten', 'të Shtunën'];
+  function min(hhmm) { var p = hhmm.split(':'); return +p[0] * 60 + +p[1]; }
+  function kohaKosove() {
+    var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Belgrade', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
+    var o = {}; parts.forEach(function (x) { o[x.type] = x.value; });
+    var dita = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(o.weekday);
+    return { dita: dita, min: +o.hour * 60 + +o.minute };
+  }
+  function update() {
+    var k = kohaKosove(), hapet = min(ORARI.hapet), mbyllet = min(ORARI.mbyllet);
+    var sotPune = ORARI.dite.indexOf(k.dita) !== -1;
+    var text, open = false;
+    if (sotPune && k.min >= hapet && k.min < mbyllet) {
+      open = true;
+      text = 'Hapur tani · deri në ' + ORARI.mbyllet;
+    } else if (sotPune && k.min < hapet) {
+      text = 'Mbyllur tani · hapemi sot në ' + ORARI.hapet;
+    } else {
+      for (var i = 1; i <= 7; i++) {
+        var d = (k.dita + i) % 7;
+        if (ORARI.dite.indexOf(d) !== -1) {
+          text = 'Mbyllur tani · hapemi ' + (i === 1 ? 'nesër' : emrat[d]) + ' në ' + ORARI.hapet;
+          break;
+        }
+      }
+    }
+    el.classList.toggle('open', open);
+    el.classList.toggle('closed', !open);
+    el.querySelector('span').textContent = text;
+  }
+  update();
+  setInterval(update, 60000);
 })();

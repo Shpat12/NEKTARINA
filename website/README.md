@@ -40,7 +40,10 @@ Hapni `index.html` me Notepad ose me ndonjë program tjetër për tekst, kërkon
 data-wa="... Mix i shijeve (19 pjesë – 15€)."   ← mesazhi që shkon në WhatsApp
 ```
 
-**Orari.** Orari del në 2 vende: kërkoni `E Martë – E Shtunë` dhe ndryshojeni në të dy vendet. Për Google ndryshoni edhe `openingHoursSpecification` në krye të `index.html`.
+**Orari.** Nëse ndryshon orari, ndryshojeni në 3 vende:
+1. `js/main.js`, rreshti `var ORARI = ...`: ditët dhe orët. Nga ky rresht del etiketa lart "Hapur tani / Mbyllur tani".
+2. `index.html`: kërkoni `E Martë – E Shtunë` dhe ndryshojeni kudo ku del.
+3. `index.html`: `openingHoursSpecification` në krye, që e lexon Google.
 
 **Numri i WhatsApp-it.** Ndryshohet në `js/main.js`, te `var WHATSAPP = '38345404819';`. Shkruhet me 383 përpara, pa 0 në fillim dhe pa hapësira.
 
