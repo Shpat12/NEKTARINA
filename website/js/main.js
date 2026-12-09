@@ -58,3 +58,38 @@ window.addEventListener('scroll', markActive, { passive: true });
 
 // 5) Viti në fund të faqes.
 document.getElementById('viti').textContent = new Date().getFullYear();
+
+// 6) Animacionet kur zbret poshtë: elementet dalin njëri pas tjetrit.
+(function () {
+  var groups = [
+    '.shead', '.cats .cat', '.pgrid .pc', '.pnote',
+    '.mbox', '.why li', '.donate', '.ways .way', '.fgrid > *'
+  ];
+  var els = [];
+  groups.forEach(function (sel) {
+    document.querySelectorAll(sel).forEach(function (el, i) {
+      el.classList.add('reveal');
+      el.style.setProperty('--d', (Math.min(i, 7) * 0.08) + 's');
+      els.push(el);
+    });
+  });
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        var el = e.target;
+        el.classList.add('in');
+        io.unobserve(el);
+        // pasi del, hiqe klasën që hover-i të punojë shpejt si zakonisht
+        setTimeout(function () {
+          el.classList.remove('reveal', 'in');
+          el.style.removeProperty('--d');
+        }, 1600);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
