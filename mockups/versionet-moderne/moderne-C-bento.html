@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nektarina Sweets — Moderne C: Bento</title>
+<link rel="icon" href="../img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -20,8 +21,10 @@
   .pill.dark{background:var(--bg);color:var(--cream)}
 
   nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
-  .logo{font-family:"Bricolage Grotesque";font-weight:800;font-size:28px;letter-spacing:-.03em}
-  .logo span{color:var(--orange)}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo img{width:auto;object-fit:contain}
+  .logo .li{height:64px}
+  .logo .lw{height:34px}
   .links{display:flex;gap:34px;font-size:15px;color:var(--gray)}
 
   .bento{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:300px 300px 260px;gap:16px}
@@ -95,6 +98,7 @@
   .c.o small,.c.o .go{color:var(--bg)}
 
   footer{padding:90px 0 40px;text-align:center}
+  .flogo{width:auto;height:240px;object-fit:contain;margin:0 auto}
   .big{font-family:"Bricolage Grotesque";font-weight:800;font-size:220px;letter-spacing:-.05em;line-height:.8;color:var(--tile)}
   .frow{display:flex;justify-content:space-between;color:var(--gray);font-size:14px;margin-top:30px}
 </style>
@@ -102,7 +106,7 @@
 <body>
 <div class="wrap">
   <nav>
-    <a class="logo" href="#">nektarina<span>.</span></a>
+    <a class="logo" href="#"><img class="li" src="../img/logo-icon-light.png" alt=""><img class="lw" src="../img/logo-wordmark-light.png" alt="Nektarina Sweets"></a>
     <div class="links"><a href="#">Produktet</a><a href="#">Çmimorja</a><a href="#">Misioni</a><a href="#">Kontakt</a></div>
     <a class="pill" href="#">Porosit tani</a>
   </nav>
@@ -183,7 +187,7 @@
   </section>
 
   <footer>
-    <div class="big">nektarina.</div>
+    <img class="flogo" src="../img/logo-full-light.png" alt="Nektarina Sweets">
     <div class="frow"><span>© 2026 Nektarina Sweets</span><span>Një ëmbëlsi për ty, një buzëqeshje për dikë tjetër.</span></div>
   </footer>
 </div>

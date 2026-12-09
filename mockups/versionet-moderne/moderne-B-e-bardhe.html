@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nektarina Sweets — Moderne B: E bardhë</title>
+<link rel="icon" href="../img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -21,8 +22,10 @@
   .btn.line{border:1px solid var(--line)}
 
   nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--line)}
-  .logo{font-family:"Bricolage Grotesque";font-weight:800;font-size:26px;letter-spacing:-.03em}
-  .logo span{color:var(--orange)}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo img{width:auto;object-fit:contain}
+  .logo .li{height:64px}
+  .logo .lw{height:34px}
   .links{display:flex;gap:38px;font-size:15px;color:var(--gray)}
   .links a:first-child{color:var(--ink);font-weight:600}
   .nr{display:flex;gap:18px;align-items:center;font-size:15px}
@@ -82,14 +85,15 @@
   .crow b{font-family:"Bricolage Grotesque";font-size:28px;font-weight:700}
   .crow .ar{width:48px;height:48px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center}
 
-  footer{border-top:1px solid var(--line);padding:30px 0;color:var(--gray);font-size:14px}
-  .frow{display:flex;justify-content:space-between}
+  footer{border-top:1px solid var(--line);padding:40px 0;color:var(--gray);font-size:14px}
+  .frow{display:flex;justify-content:space-between;align-items:center}
+  .fl{width:auto;height:110px;object-fit:contain}
 </style>
 </head>
 <body>
 <div class="wrap">
   <nav>
-    <a class="logo" href="#">nektarina<span>.</span></a>
+    <a class="logo" href="#"><img class="li" src="../img/logo-icon.png" alt=""><img class="lw" src="../img/logo-wordmark.png" alt="Nektarina Sweets"></a>
     <div class="links"><a href="#">Kreu</a><a href="#">Produktet</a><a href="#">Çmimorja</a><a href="#">Misioni</a><a href="#">Kontakt</a></div>
     <div class="nr"><span>045 404 819</span><a class="btn dark" href="#">Porosit</a></div>
   </nav>
@@ -180,6 +184,6 @@
   </div>
 </section>
 
-<footer><div class="wrap frow"><span>© 2026 Nektarina Sweets</span><span>Pastiçeri sociale · Arbëri, Prishtinë</span></div></footer>
+<footer><div class="wrap frow"><img class="fl" src="../img/logo-full.png" alt="Nektarina Sweets"><span>© 2026 Nektarina Sweets</span><span>Pastiçeri sociale · Arbëri, Prishtinë</span></div></footer>
 </body>
 </html>

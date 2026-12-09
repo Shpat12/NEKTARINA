@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nektarina Sweets — Moderne A: Portokalli</title>
+<link rel="icon" href="../img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -20,8 +21,10 @@
 
   .top{background:var(--orange);color:#fff;padding-bottom:110px;border-radius:0 0 48px 48px;position:relative;overflow:hidden}
   nav{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
-  .logo{font-family:"Bricolage Grotesque";font-weight:800;font-size:30px;letter-spacing:-.03em}
-  .logo span{color:var(--ink)}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo img{width:auto;object-fit:contain}
+  .logo .li{height:64px}
+  .logo .lw{height:34px}
   .links{display:flex;gap:6px;background:rgba(255,255,255,.18);padding:6px;border-radius:999px;font-weight:500;font-size:15px}
   .links a{padding:9px 18px;border-radius:999px}
   .links a.on{background:#fff;color:var(--ink)}
@@ -99,6 +102,7 @@
   .way .go{margin-top:16px;font-weight:600}
 
   footer{background:var(--orange);color:#fff;margin-top:30px;padding:70px 0 40px;border-radius:48px 48px 0 0}
+  .flogo{width:auto;height:230px;object-fit:contain}
   .bigname{font-family:"Bricolage Grotesque";font-weight:800;font-size:200px;letter-spacing:-.05em;line-height:.85}
   .frow{display:flex;justify-content:space-between;margin-top:40px;font-size:15px;opacity:.9}
 </style>
@@ -107,7 +111,7 @@
 <div class="top">
   <div class="wrap">
     <nav>
-      <a class="logo" href="#">nektarina<span>.</span></a>
+      <a class="logo" href="#"><img class="li" src="../img/logo-icon-white.png" alt=""><img class="lw" src="../img/logo-wordmark-white.png" alt="Nektarina Sweets"></a>
       <div class="links"><a class="on" href="#">Kreu</a><a href="#">Produktet</a><a href="#">Çmimorja</a><a href="#">Misioni</a><a href="#">Kontakt</a></div>
       <a class="pill" href="#">Porosit tani →</a>
     </nav>
@@ -200,7 +204,7 @@
 
 <footer>
   <div class="wrap">
-    <div class="bigname">nektarina.</div>
+    <img class="flogo" src="../img/logo-full-white.png" alt="Nektarina Sweets">
     <div class="frow"><span>Rruga Kosturi, Arbëri, Prishtinë</span><span>045 404 819</span><span>@nektarinasweets</span><span>fondacionifreskia.org</span><span>© 2026</span></div>
   </div>
 </footer>
