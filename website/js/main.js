@@ -93,3 +93,25 @@ document.getElementById('viti').textContent = new Date().getFullYear();
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   els.forEach(function (el) { io.observe(el); });
 })();
+
+// 7) Kur pajisja nuk i lejon animacionet: në vend të tyre trego foton që lëviz.
+(function () {
+  var stack = document.querySelector('.stack');
+  var rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function update() {
+    if (rm.matches) {
+      if (!stack.querySelector('.stack-anim')) {
+        var img = new Image();
+        img.src = 'img/hero-anim.webp';
+        img.alt = '';
+        img.className = 'stack-anim';
+        stack.appendChild(img);
+      }
+      stack.classList.add('has-anim');
+    } else {
+      stack.classList.remove('has-anim');
+    }
+  }
+  update();
+  if (rm.addEventListener) rm.addEventListener('change', update); else rm.addListener(update);
+})();

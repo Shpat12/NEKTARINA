@@ -46,6 +46,8 @@ data-wa="... Mix i shijeve (19 pjesë – 15€)."   ← mesazhi që shkon në W
 
 **Fotot.** Zëvendësoni foton në dosjen `img/` me një foto tjetër **me të njëjtin emër**, p.sh. `bakllava.jpg`. Fotot mbajini nën 1 MB.
 
+**Animacionet.** Kur pajisja i lejon animacionet, faqja përdor animacionet e zakonshme. Kur nuk i lejon (në Windows: *Animation effects* Off), në kokë del fotoja që lëviz `img/hero-anim.webp`. Ajo është si GIF, por me cilësi më të mirë.
+
 ## Linket që përdor faqja
 
 - Instagram: https://www.instagram.com/nektarinasweets/
